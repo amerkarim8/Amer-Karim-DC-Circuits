@@ -7,8 +7,8 @@ suite runs.
 
 Built by **Amer Karim**.
 
-- Live page: https://amerkarim114-hab.github.io/Amer-Karim-DC-Circuits-Calculator/
-- Source: https://github.com/amerkarim114-hab/Amer-Karim-DC-Circuits-Calculator
+- Live page: https://amerkarim8.github.io/Amer-Karim-DC-Circuits/
+- Source: https://github.com/amerkarim8/Amer-Karim-DC-Circuits
 
 ## The formulas
 
